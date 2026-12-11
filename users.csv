@@ -1,0 +1,6 @@
+name,email,role
+Mohamed Ibrahim,ibrahim.cybrx@gmail.com,SOC Analyst
+Ananya Rao,ananya.rao@example.com,Security Engineer
+Karthik Nair,karthik.nair@example.com,Threat Researcher
+Priya Sharma,priya.sharma@example.com,Cloud Security
+bad_row_missing_email,,Intern
